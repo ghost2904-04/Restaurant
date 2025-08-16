@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Gourmet Place - Restaurant</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <!-- External CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#" class="logo" onclick="showPage('home')">The Gourmet Place</a>
+            <div class="nav-links">
+                <a href="#" id="nav-home" class="nav-link active" onclick="showPage('home')">Home</a>
+                <a href="#" id="nav-menu" class="nav-link" onclick="showPage('menu')">Menu</a>
+                <a href="#" id="nav-reservations" class="nav-link" onclick="showPage('reservations')">Reservations</a>
+                <a href="#" id="nav-events" class="nav-link" onclick="showPage('events')">Events</a>
+            </div>
+            <div class="mobile-menu-icon">
+                <button id="mobile-menu-button">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="mobile-menu hidden">
+            <a href="#" class="mobile-nav-link" onclick="showPage('home')">Home</a>
+            <a href="#" class="mobile-nav-link" onclick="showPage('menu')">Menu</a>
+            <a href="#" class="mobile-nav-link" onclick="showPage('reservations')">Reservations</a>
+            <a href="#" class="mobile-nav-link" onclick="showPage('events')">Events</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Home Page -->
+        <section id="home" class="page">
+            <!-- Hero Section -->
+            <div class="hero">
+                <div class="hero-content">
+                    <h1 class="hero-title">Experience Culinary Excellence</h1>
+                    <p class="hero-subtitle">Taste the tradition, feel the passion.</p>
+                    <button onclick="showPage('reservations')" class="btn btn-primary">Book a Table</button>
+                </div>
+            </div>
+
+            <!-- About Us Section -->
+            <div class="container section text-center">
+                <h2 class="section-title">Our Story</h2>
+                <p class="section-paragraph">
+                    Founded in 2010, The Gourmet Place has been a sanctuary for food lovers seeking an unforgettable dining experience. Our philosophy is simple: use the freshest local ingredients to create dishes that are both innovative and comforting. Join us for a meal and become part of our family's story.
+                </p>
+            </div>
+            
+            <!-- Featured Section -->
+            <div class="bg-light section">
+                 <div class="container">
+                    <h2 class="section-title text-center">What We Offer</h2>
+                    <div class="grid grid-3">
+                        <div class="feature-card">
+                            <img src="dining.webp" class="feature-icon" alt="Fine Dining Icon">
+                            <h3 class="feature-title">Fine Dining</h3>
+                            <p>Exquisite dishes crafted by our world-class chefs.</p>
+                        </div>
+                        <div class="feature-card">
+                            <img src="cozy1.jpg" class="feature-icon" alt="Cozy Ambience Icon">
+                            <h3 class="feature-title">Cozy Ambience</h3>
+                            <p>A warm and inviting atmosphere for any occasion.</p>
+                        </div>
+                        <div class="feature-card">
+                            <img src="private.jpg" class="feature-icon" alt="Private Events Icon">
+                            <h3 class="feature-title">Private Events</h3>
+                            <p>Host your special moments with our dedicated service.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Page -->
+        <section id="menu" class="page hidden">
+            <div class="container section">
+                <h1 class="page-title">Our Menu</h1>
+                
+                <!-- Appetizers -->
+                <div class="menu-category">
+                    <h2 class="menu-category-title">Appetizers</h2>
+                    <div class="grid grid-2">
+                        <div class="menu-card">
+                            <h3>Bruschetta al Pomodoro</h3>
+                            <p class="menu-description">Grilled bread topped with fresh tomatoes, garlic, basil, and olive oil.</p>
+                            <p class="menu-price">Rs.2500</p>
+                        </div>
+                        <div class="menu-card">
+                            <h3>Calamari Fritti</h3>
+                            <p class="menu-description">Lightly battered and fried squid served with a spicy marinara sauce.</p>
+                            <p class="menu-price">Rs.3800</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Courses -->
+                <div class="menu-category">
+                    <h2 class="menu-category-title">Main Courses</h2>
+                    <div class="grid grid-2">
+                        <div class="menu-card">
+                            <h3>Filet Mignon</h3>
+                            <p class="menu-description">8oz center-cut filet, served with mashed potatoes and grilled asparagus.</p>
+                            <p class="menu-price">Rs.4500</p>
+                        </div>
+                        <div class="menu-card">
+                            <h3>Pan-Seared Salmon</h3>
+                            <p class="menu-description">Crispy skin salmon with a lemon-dill sauce, over a bed of quinoa.</p>
+                            <p class="menu-price">Rs.3200</p>
+                        </div>
+                         <div class="menu-card">
+                            <h3>Chicken Parmesan</h3>
+                            <p class="menu-description">Breaded chicken breast, fried and topped with marinara sauce and mozzarella.</p>
+                            <p class="menu-price">Rs.2800</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Desserts -->
+                <div class="menu-category">
+                    <h2 class="menu-category-title">Desserts</h2>
+                    <div class="grid grid-2">
+                        <div class="menu-card">
+                            <h3>Tiramisu</h3>
+                            <p class="menu-description">Classic Italian dessert with layers of coffee-soaked ladyfingers and mascarpone cream.</p>
+                            <p class="menu-price">Rs.1000</p>
+                        </div>
+                        <div class="menu-card">
+                            <h3>Chocolate Lava Cake</h3>
+                            <p class="menu-description">Warm chocolate cake with a gooey molten center, served with vanilla ice cream.</p>
+                            <p class="menu-price">Rs.1200</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reservations Page -->
+        <section id="reservations" class="page hidden">
+            <div class="container section">
+                <h1 class="page-title">Make a Reservation</h1>
+                <div class="form-container">
+                    <form id="reservation-form">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-grid form-grid-3">
+                            <div class="form-group">
+                                <label for="date">Date</label>
+                                <input type="date" id="date" name="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="time">Time</label>
+                                <input type="time" id="time" name="time" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="guests">Number of Guests</label>
+                                <input type="number" id="guests" name="guests" min="1" max="12" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="requests">Special Requests</label>
+                            <textarea id="requests" name="requests" rows="3"></textarea>
+                        </div>
+                        <div class="text-center">
+                            <button type="submit" class="btn btn-primary">Submit Reservation</button>
+                        </div>
+                    </form>
+                    <div id="form-message" class="form-message"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Events Page -->
+        <section id="events" class="page hidden">
+            <div class="container section">
+                <h1 class="page-title">Upcoming Events</h1>
+                <div class="events-list">
+                    <!-- Event 1 -->
+                    <div class="event-card">
+                        <img class="event-image" src="jazz.jpeg" alt="Live Jazz Night">
+                        <div class="event-details">
+                            <h2 class="event-title">Live Jazz Night</h2>
+                            <p class="event-date">Every Friday | 8:00 PM - 11:00 PM</p>
+                            <p>
+                                Unwind with the smooth sounds of live jazz. Our house band plays a mix of classic and contemporary tunes, creating the perfect backdrop for a relaxing evening. No cover charge, but reservations are highly recommended.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Event 2 -->
+                    <div class="event-card">
+                         <img class="event-image event-image-right" src="wine.jpeg" alt="Wine Tasting Event">
+                        <div class="event-details">
+                            <h2 class="event-title">Seasonal Wine Tasting</h2>
+                            <p class="event-date">Saturday, October 26th | 6:00 PM</p>
+                            <p>
+                                Join our sommelier for a curated tasting of five exquisite wines from around the world, perfectly paired with artisanal cheeses and charcuterie. A delightful experience for both novice and seasoned wine lovers. Limited spots available.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="grid grid-3">
+                <div class="footer-col">
+                    <h3 class="footer-title">The Gourmet Place</h3>
+                    <p>123 Culinary Lane, Foodie City, 12345</p>
+                </div>
+                <div class="footer-col">
+                    <h3 class="footer-title">Hours</h3>
+                    <p>Mon - Thu: 5pm - 10pm</p>
+                    <p>Fri - Sun: 4pm - 11pm</p>
+                </div>
+                <div class="footer-col">
+                    <h3 class="footer-title">Contact Us</h3>
+                    <p>Email: contact@gourmetplace.com</p>
+                    <p>Phone: +91 92456-74890</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 The Gourmet Place. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- External JS File -->
+    <script src="script.js"></script>
+</body>
+</html>
